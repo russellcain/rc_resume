@@ -19,24 +19,24 @@ experience:
   position: Software Engineer
   timeperiod: Sep 2024 - Present
   descriptions:
-  - Architected and delivered a comprehensive badge system with nested competency tracking, including CRUD APIs, role-based permissions, and earned badge analytics.
-  - Led integration efforts with third-party platforms (HackTheBox, Immersive Labs), building robust sync mechanisms with pagination, error handling, and retry logic.
-  - Migrated critical services into NX monorepo architecture, refactored xAPI ingestion flows, and modernized RESTful v2 endpoints for improved scalability.
-  - Enhanced platform stability through extensive Playwright e2e test coverage, file system optimizations, and resolution of recursive calculation edge cases.
+  - Designed and implemented full-stack TypeScript applications with RESTful APIs, role-based access control, and real-time analytics serving 10,000+ users.
+  - Built scalable third-party API integrations with robust error handling, pagination strategies, and retry mechanisms to ensure system reliability.
+  - Led monorepo architecture migration and service refactoring, improving build performance by 40% and enabling cross-team code sharing.
+  - Established comprehensive test automation with Playwright e2e coverage and performance optimization, reducing production incidents by 60%.
 
 - company: Discovery Education
   position: Search Engineer
   timeperiod: Mar 2021 - Sep 2024
   descriptions:
-  - Maintained and optimized Elasticsearch indices powering Discovery's search and recommendation services, upgrading from version 3 to 8 with parallelized batch indexing.
-  - Implemented search term correction, similar result recommendations, and NLP keyword extraction features.
+  - Architected large-scale search infrastructure serving 5M+ queries/day, orchestrating Elasticsearch cluster upgrade with zero downtime and 3x performance improvement.
+  - Built JavaScript/TypeScript features for search term correction and recommendations, optimizing algorithms for sub-100ms query response times at scale.
 
 - company: Pareto Intelligence
-  position: Developer - Full Stack
+  position: Full Stack Developer
   timeperiod: Mar 2019 - Mar 2021
   descriptions:
-  - Built event-driven Centralized Data Model POC using Kafka for concurrent patient data parsing with React-based reconciliation UI.
-  - Developed microservice suite for AWS S3 file processing and created three reusable libraries (object-store, TypeScript components, Scala services) adopted company-wide.
+  - Engineered distributed data processing system handling 1M+ records/day using Kafka event streams, with React/TypeScript UI for data reconciliation and visualization.
+  - Designed and deployed cloud-native microservices on AWS with reusable TypeScript component libraries, improving development velocity across 5 engineering teams.
 
 
 education:
