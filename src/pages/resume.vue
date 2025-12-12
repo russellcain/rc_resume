@@ -1,11 +1,11 @@
 <template>
-<div class="page-wrapper">
-  <div class="page" :id="$route.params.resumeid">
-    <div class="page-inner">
-      <component :is="$route.params.resumeid"></component>
+    <div class="page-wrapper">
+        <div class="page" :id="$route.params.resumeid">
+            <div class="page-inner">
+                <component :is="$route.params.resumeid"></component>
+            </div>
+        </div>
     </div>
-  </div>
-</div>
 </template>
 
 <script>
@@ -17,31 +17,31 @@ export default Vue.component('resume', {
 </script>
 
 <style scoped>
-.page-inner{
-  height: 100%;
-  width: 100%;
+.page-inner {
+    height: 100%;
+    width: 100%;
 }
 .page-wrapper {
-  overflow-x: hidden;
-  background: #CCCCCC;
-  margin: 0;
-  padding: 0;
-  -webkit-print-color-adjust: exact;
-  box-sizing: border-box;
+    overflow-x: hidden;
+    background: #cccccc;
+    margin: 0;
+    padding: 0;
+    -webkit-print-color-adjust: exact;
+    box-sizing: border-box;
 }
 
 .resume {
-  height: 100%;
-  width: 100%;
+    height: 100%;
+    width: 100%;
 }
 
 .page {
-  background: white;
-  position: relative;
-  width: 21cm;
-  height: 29.68cm;
-  display: block;
-  page-break-after: auto;
-  overflow: hidden;
+    background: white;
+    position: relative;
+    width: 21cm;
+    height: 29.68cm;
+    display: block;
+    page-break-after: auto;
+    overflow: hidden;
 }
 </style>

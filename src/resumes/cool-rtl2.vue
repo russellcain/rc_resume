@@ -75,7 +75,7 @@
                 </div>
                 <div v-if="person.projects" class="section">
                     <div class="section-headline" style="justify-content: flex-end">
-                        <i class="section-headline__icon material-icons">code</i>{{ lang.projects }}
+                        {{ lang.projects }}
                     </div>
 
                     <div class="section-content section-content--plain">

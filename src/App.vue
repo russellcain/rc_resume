@@ -1,7 +1,7 @@
 <template>
-<div id="app">
-  <router-view></router-view>
-</div>
+    <div id="app">
+        <router-view></router-view>
+    </div>
 </template>
 
 <script>
@@ -21,9 +21,9 @@ export default {
 @import '../node_modules/raleway-webfont/raleway.css';
 
 body {
-  padding: 0;
-  margin: 0;
-  overflow-x: hidden;
-  background: #CCCCCC;
+    padding: 0;
+    margin: 0;
+    overflow-x: hidden;
+    background: #cccccc;
 }
 </style>
