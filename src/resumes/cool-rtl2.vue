@@ -1,7 +1,10 @@
 <template>
   <div class="resume">
     <div class="banner">
-      <div class="banner__fullname" style="margin-top: -5px; margin-bottom: 5px">
+      <div
+        class="banner__fullname"
+        style="margin-top: -5px; margin-bottom: 5px"
+      >
         {{ person.name.first }} "{{ person.name.nickname }}"
         {{ person.name.last }}
       </div>
@@ -78,11 +81,16 @@
             </a>
           </div>
         </div>
-
         <div class="section">
-          <div class="section-headline" style="justify-content: flex-end">Hobbies</div>
+          <div class="section-headline" style="justify-content: flex-end">
+            Hobbies
+          </div>
           <div class="section-content section-content--plain">
-            <a v-for="(hobby, index) in person.hobbies" class="section-link" :key="index">
+            <a
+              v-for="(hobby, index) in person.hobbies"
+              class="section-link"
+              :key="index"
+            >
               {{ hobby.name }}
               <i
                 class="section-link__icon material-icons"
@@ -92,12 +100,36 @@
             </a>
           </div>
         </div>
+        <div v-if="person.projects" class="section">
+          <div class="section-headline">
+            <i class="section-headline__icon material-icons">code</i
+            >{{ lang.projects }}
+          </div>
+
+          <div class="section-content">
+            <a
+              v-for="(project, index) in person.projects"
+              :key="index"
+              class="section-content__item"
+              style="margin-top: 10px"
+            >
+              <span class="section-content__header"> {{ project.name }} </span>
+              <span class="section-content__subheader">{{
+                project.platform
+              }}</span>
+              <span class="section-content__text--light">
+                {{ project.description }}
+              </span>
+            </a>
+          </div>
+        </div>
       </div>
 
       <div class="content__right">
         <div class="section">
           <div class="section-headline" style="margin-bottom: -5px">
-            <i class="section-headline__icon material-icons">work</i>{{ lang.experience }}
+            <i class="section-headline__icon material-icons">work</i
+            >{{ lang.experience }}
           </div>
 
           <div class="section-content">
@@ -109,7 +141,9 @@
               :href="experience.website"
             >
               <span class="section-content__header">
-                <div class="section-content__header">{{ experience.position }}</div>
+                <div class="section-content__header">
+                  {{ experience.position }}
+                </div>
                 <div class="section-content__subheader">
                   {{ experience.company }}
                 </div>
@@ -152,33 +186,14 @@
               <span class="section-content__header">
                 {{ education.school }}
               </span>
-              <span class="section-content__subheader">{{ education.degree }}</span>
+              <span class="section-content__subheader">{{
+                education.degree
+              }}</span>
               <i class="section-content__text">
                 {{ education.timeperiod }}
               </i>
               <span class="section-content__text--light">
                 {{ education.description }}
-              </span>
-            </a>
-          </div>
-        </div>
-
-        <div v-if="person.projects" class="section">
-          <div class="section-headline">
-            <i class="section-headline__icon material-icons">code</i>{{ lang.projects }}
-          </div>
-
-          <div class="section-content">
-            <a
-              v-for="(project, index) in person.projects"
-              :key="index"
-              class="section-content__item"
-              style="margin-top: 10px"
-            >
-              <span class="section-content__header"> {{ project.name }} </span>
-              <span class="section-content__subheader">{{ project.platform }}</span>
-              <span class="section-content__text--light">
-                {{ project.description }}
               </span>
             </a>
           </div>
@@ -191,10 +206,10 @@
 </template>
 
 <script>
-import Vue from 'vue';
-import { getVueOptions } from './options';
+import Vue from "vue";
+import { getVueOptions } from "./options";
 
-const name = 'cool-rtl2';
+const name = "cool-rtl2";
 export default Vue.component(name, getVueOptions(name));
 </script>
 
@@ -209,16 +224,16 @@ export default Vue.component(name, getVueOptions(name));
 @left-column-width: 240px;
 
 @left_side: {
-  justify-content: 'flex-end';
+  justify-content: "flex-end";
 };
 
 @right_side: {
-  justify-content: 'flex-start';
+  justify-content: "flex-start";
 };
 
 .resume {
   position: relative;
-  font-family: 'Roboto' !important;
+  font-family: "Roboto" !important;
   font-size: 0.9em;
 }
 
@@ -230,7 +245,7 @@ export default Vue.component(name, getVueOptions(name));
   width: @picture-size;
   border-radius: 50%;
   border: 5px solid @accent-color;
-  content: url('../../resume/id.png');
+  content: url("../../resume/id.png");
   z-index: 2;
 }
 
