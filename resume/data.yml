@@ -15,23 +15,28 @@ birth:
 # you may add more experiences by duplicating the template
 
 experience:
+- company: PeloTech
+  position: Software Engineer
+  timeperiod: Sep 2024 - Present
+  descriptions:
+  - Architected and delivered a comprehensive badge system with nested competency tracking, including CRUD APIs, role-based permissions, and earned badge analytics.
+  - Led integration efforts with third-party platforms (HackTheBox, Immersive Labs), building robust sync mechanisms with pagination, error handling, and retry logic.
+  - Migrated critical services into NX monorepo architecture, refactored xAPI ingestion flows, and modernized RESTful v2 endpoints for improved scalability.
+  - Enhanced platform stability through extensive Playwright e2e test coverage, file system optimizations, and resolution of recursive calculation edge cases.
+
 - company: Discovery Education
   position: Search Engineer
-  timeperiod: Mar 2021 - Present
+  timeperiod: Mar 2021 - Sep 2024
   descriptions:
-  - Resident search expert in charge of creating, maintaining, and improving the elastic indices which back Discovery's results and recommendation services.
-  - Oversaw upgrade from Elasticsearch 3 to version 8, parallelizing the batch indexing jobs along the way.
-  - Projects included search term correction logic, support for similar result recommendation, NLP keyword extraction.
-  - Dockerized an elastic search cluster for speedier local development and test isolation.
-
+  - Maintained and optimized Elasticsearch indices powering Discovery's search and recommendation services, upgrading from version 3 to 8 with parallelized batch indexing.
+  - Implemented search term correction, similar result recommendations, and NLP keyword extraction features.
 
 - company: Pareto Intelligence
   position: Developer - Full Stack
   timeperiod: Mar 2019 - Mar 2021
   descriptions:
-  - Orchestrated a Centralized Data Model POC which leveraged concurrent parsing of patient data within an event-driven, Kafka-backed design. Users could perform data reconciliation through the adjoining React UI.
-  - Crafted a microservice family to schedule AWS S3 file processing and movement, now used within the company's flagship injestion framework.
-  - Pioneered three libraries, an AWS object-store, a Typescript component package, and a Scala backend service to minimize tech-debt and promote development consistency, each of which are used daily.
+  - Built event-driven Centralized Data Model POC using Kafka for concurrent patient data parsing with React-based reconciliation UI.
+  - Developed microservice suite for AWS S3 file processing and created three reusable libraries (object-store, TypeScript components, Scala services) adopted company-wide.
 
 
 education:
