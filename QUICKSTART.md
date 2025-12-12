@@ -59,6 +59,41 @@ All resume content is in `resume/data.yml`. Edit this file to update:
 - Use action verbs and quantify achievements when possible
 - Remove optional sections if needed (hobbies, contributions)
 
+## Editor Configuration
+
+### Zed Editor
+
+This project includes `.zed/settings.json` which automatically configures Zed to:
+- Use single quotes for JavaScript and Vue files
+- Format on save with Prettier
+- Apply ESLint fixes automatically
+
+No additional setup needed - just open the project in Zed!
+
+### Other Editors (VS Code, etc.)
+
+The project includes `.prettierrc` for consistent formatting:
+
+```json
+{
+  "singleQuote": true,
+  "trailingComma": "none",
+  "semi": true,
+  "tabWidth": 4
+}
+```
+
+**VS Code Setup:**
+1. Install the Prettier extension
+2. Enable "Format on Save" in settings
+3. The `.prettierrc` file will be automatically detected
+
+**Manual Formatting:**
+You can also run Prettier manually if it's installed:
+```bash
+npx prettier --write "**/*.{js,vue}"
+```
+
 ## Troubleshooting
 
 **"digital envelope routines::unsupported" error?**
@@ -85,8 +120,11 @@ rm -rf node_modules package-lock.json
 npm install
 ```
 
-**ESLint errors about quotes?**
-- The project uses single quotes - if you edit `.js` files, use `'` not `"`
+**ESLint warnings about quotes?**
+- Single quotes are preferred but not required (changed from error to warning)
+- The build will succeed with either quote style
+- Configure your editor (see "Editor Configuration" section above) to auto-format with single quotes
+- Warnings are informational only and won't break the build
 
 ## Branch Info
 
