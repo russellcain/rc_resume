@@ -44,8 +44,26 @@ After making changes:
 1. Run `npm run dev` to preview
 2. Run `npm run pdf` to generate the updated PDF
 
+## Tested Workflow
+
+The following has been tested and confirmed working:
+
+```bash
+# 1. Install dependencies (one time)
+npm install
+
+# 2. Preview your resume in browser
+npm run dev
+# Visit: http://localhost:8080/#/resume/cool-rtl2
+
+# 3. Generate PDF (in a new terminal or after stopping dev server)
+npm run pdf
+# Output: pdf/cool-rtl2.pdf (1 page, ~1MB)
+```
+
 ## Notes
 
 - This branch has been simplified to only support the `cool-rtl2` template
 - All unnecessary templates, tests, and documentation have been removed
-- The Node version has been updated from 14.21.2 to 18.20.0
+- Works with Node.js 18+ (including latest versions like v23)
+- The `NODE_OPTIONS=--openssl-legacy-provider` flag is automatically applied to fix webpack 4 compatibility
