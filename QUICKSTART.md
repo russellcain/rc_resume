@@ -2,11 +2,11 @@
 
 ## Initial Setup
 
-1. **Switch to the correct Node version:**
-   ```bash
-   nvm use
-   ```
-   This will use Node.js 18.20.0 as specified in `.nvmrc`
+1. **Node.js version:**
+   - This project works with Node.js 18+ (including the latest versions)
+   - The legacy OpenSSL provider is automatically configured in package.json scripts
+   - If you have `nvm` installed, you can run `nvm use` to use Node 18.20.0
+   - Otherwise, any Node.js 18+ version should work fine
 
 2. **Install dependencies:**
    ```bash
@@ -61,15 +61,22 @@ All resume content is in `resume/data.yml`. Edit this file to update:
 
 ## Troubleshooting
 
+**"digital envelope routines::unsupported" error?**
+- This has been fixed! The package.json now includes `NODE_OPTIONS=--openssl-legacy-provider` flag
+- If you still see this error, make sure you've run `npm install` after pulling the latest changes
+
 **Port 8080 already in use?**
 ```bash
 # Kill the existing process
 lsof -ti:8080 | xargs kill -9
+# On macOS, you might need:
+pkill -f "dev-server"
 ```
 
 **PDF generation hanging?**
 - Make sure the dev server is fully started before running `npm run pdf`
-- Try running `npm run dev` first, wait for it to fully load, then in another terminal run the pdf export
+- Wait for "Compiled with warnings" message before the PDF export begins
+- The `npm run pdf` command handles starting/stopping the server automatically
 
 **Dependencies issues?**
 ```bash
@@ -77,6 +84,9 @@ lsof -ti:8080 | xargs kill -9
 rm -rf node_modules package-lock.json
 npm install
 ```
+
+**ESLint errors about quotes?**
+- The project uses single quotes - if you edit `.js` files, use `'` not `"`
 
 ## Branch Info
 
