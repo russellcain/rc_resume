@@ -9,8 +9,8 @@
     "url": "git+https://github.com/salomonelli/best-resume-ever.git"
   },
   "scripts": {
-    "dev": "node build/dev-server.js",
-    "pdf": "concurrently \"npm run dev\" \"node scripts/export.js\" --success first --kill-others --raw"
+    "dev": "NODE_OPTIONS=--openssl-legacy-provider node build/dev-server.js",
+    "pdf": "NODE_OPTIONS=--openssl-legacy-provider concurrently \"npm run dev\" \"node scripts/export.js\" --success first --kill-others --raw"
   },
   "dependencies": {
     "font-awesome": "4.7.0",
